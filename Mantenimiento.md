@@ -28,7 +28,7 @@ Con estos cambios se satisfarían todos los criterios propuestos por PMD/Findbug
 ### Análisis de viabilidad
 Para cada cambio, la viabilidad será diferente, por lo que analizaremos estos de forma individual:
 
-* PC1:
+* PC1: 
 
 * PC2:
 
