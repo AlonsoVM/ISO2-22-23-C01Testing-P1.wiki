@@ -39,7 +39,7 @@ El criterio de prioridad se ha organizado de acuerdo al nivel de esfuerzo de sol
 PC | PRIORIDAD
 |-----------|--------------|
 |PC1 | 1
-|PC2 | 2
+|PC2 | 1
 
 ### Asignación de tareas
 Las tareas a realizar para los cambios serían las siguientes:
