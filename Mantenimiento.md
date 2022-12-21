@@ -64,9 +64,33 @@ Informes | ALONSO Y JORGE | 1 HORA | 19:30h
 
 ### Registro de aprobación
 
+El registro de aprobación es aprobado por los integrantes del equipo a día 21/12/2022. Se crean los issues y se realizan todas las tareas, cerrando los issues correspondientes a la milestone "Mantenimiento". A continuación podemos ver una captura que verifica que todos los issues están cerrados, así como los incrementos mediante commits: NOTA: Tras algunos problemas a la hora de subir los informes, hay 1 commit sobre la rama Mantenimiento que es el incremento real de esta.
+
+
+
+
+
 ## Informe de ejecución
 
 ### Uso de ramas para cambios en mantenimiento
+
+Para tratar con el mantenimiento, se crea la rama Mantenimiento, que contendrá los informes y cambios correspondientes a los incrementos de estos. A su vez, en caso de que los cambios sean fructíferos, se planteará la opción de realizar un pull&request hacia la rama main, con el objetivo de incrementar esta hasta su versión 1.0.0, ya con el mantenimiento comprobado.
+
+Actualización: Se decide crear un nueva rama, Pruebas, que contendrá la copia del main antes del merge con Mantenimiento, para que quede constancia del estado inicial del sistema, tras la primera iteración relacionada con la creación y las pruebas iniciales.
+
+### Estado del sistema tras los cambios
+
+Tras realizar la ejecución de los plugins sobre el proyecto, obtenemos los informes generados por estos. Como era de esperar, los cambios realizados han solucionado los problemas relacionados de la T1, T2 y T3, aunque el problema relacionado con la T4 no ha sido solucionado. Tras un pequeño análisis, el equipo no ha sido capaz de encontrar solución a este, por lo que se planteará para futuros mantenimientos, en los que un equipo con mayor experiencia pueda llegar a una solución.
+
+En cuanto a los nuevos errores encontrados, son errores de formato que de ser solucionados, generarían errores de funcionamiento del sistema, por lo que se decide ignorarlos, ya que no son críticos para el sistema. Esto sería un resumen de toda la información proporcionada por la herramienta PMD.
+
+En la herramienta Findbugs, vemos un cambio muy importante, ya que pasamos de tener 3 bugs maliciosos con prioridad media, a haberlos solucionado, mediante la tarea T3.
+
+Añadido a esto, tras los cambios, la cobertura de sentencias pasa de un 85% a un 86,6%, que no es un cambio significativo, pero es un dato a destacar.
+
+
+
+
 
 
 
