@@ -13,7 +13,7 @@ _Clase fechaP_
 Según FindBugs, indica 2 bugs donde ambos sobre el mismo problema. Los errores a mejorar del código serían los siguientes:
 
 > los nombres de las clases deben comenzar con una letra mayúscula (NM_CLASS_NAMING_CONVENTION)
-> Los nombres de las clases deben ser sustantivos, en mayúsculas y minúsculas, con la primera letra de cada palabra interna en mayúscula. Trate de > mantener los nombres de sus clases simples y descriptivos. Use palabras completas, evite acrónimos y abreviaturas (a menos que la abreviatura se use > mucho más que la forma larga, como URL o HTML).
+Los nombres de las clases deben ser sustantivos, en mayúsculas y minúsculas, con la primera letra de cada palabra interna en mayúscula. Trate de mantener los nombres de sus clases simples y descriptivos. Use palabras completas, evite acrónimos y abreviaturas (a menos que la abreviatura se use mucho más que la forma larga, como URL o HTML).
 
 ## Informe de diagnóstico
 ### Estudio de los posibles cambios
