@@ -18,6 +18,45 @@ Los posibles cambios al sistema para solucionar los problemas detectados anterio
 
 Con estos cambios se satisfarían todos los criterios propuestos por PMD/Findbugs para mejorar el código.
 
+## Análisis de viabilidad
+Para cada cambio, la viabilidad será diferente, por lo que analizaremos estos de forma individual:
+
+* PC1:
+
+* PC2:
+
+En resumen, los cuatro cambios propuestos son viables, por lo que se realizarán en su totalidad. El orden se define en las secciones siguientes.
+
+## Criterio de prioridad
+El criterio de prioridad se ha organizado de acuerdo al nivel de esfuerzo de solución del error. Por ello, se producirán primero aquellos cambios que supongan más esfuerzo y más tarde aquellos con un esfuerzo mínimo.
+PC | PRIORIDAD
+|-----------|--------------|
+|PC1 | 1
+|PC2 | 1
+
+##Asignación de tareas
+Las tareas a realizar para los cambios serían las siguientes:
+
+T1
+T2
+
+La asignación de tareas, se acuerda en el equipo de la siguiente forma:
+
+T1 - JORGE
+T2 - ALONSO
+
+##Plan de mantenimiento
+El plan de mantenimiento se acuerda a día 21/12/2022, con fecha de inicio y final ese mismo día, por el esfuerzo estimado de realización, que se estima en 2h, pero puede ser menor. Así, el plan de mantenimiento comenzaría a las 16:30h de ese día y terminaría a las 19:00h. Las tareas, con sus duraciones, se expresan en la siguiente tabla:
+
+TAREA | ENCARGADO | DURACIÓN | HORA LÍMITE
+-- | -- | -- | --
+T1 | Carlos | 30min | 17:00h
+T2 | Víctor | 30min | 17:30h
+T3 | Carlos | 30min | 18:00h
+T4 | Víctor | 30min | 18:30h
+Informes | Víctor y Carlos | 30min | 19:00h
+
+
 
 
 
