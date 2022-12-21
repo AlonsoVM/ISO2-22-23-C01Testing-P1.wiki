@@ -37,23 +37,24 @@ PC | PRIORIDAD
 ###Asignación de tareas
 Las tareas a realizar para los cambios serían las siguientes:
 
-T1
-T2
+* T1:
+* T2:
 
 La asignación de tareas, se acuerda en el equipo de la siguiente forma:
 
-T1 - JORGE
-T2 - ALONSO
+* T1 - JORGE
+* T2 - ALONSO
 
 ###Plan de mantenimiento
-El plan de mantenimiento se acuerda a día 21/12/2022, con fecha de inicio y final ese mismo día, por el esfuerzo estimado de realización, que se estima en 2h, pero puede ser menor. Así, el plan de mantenimiento comenzaría a las 16:30h de ese día y terminaría a las 19:00h. Las tareas, con sus duraciones, se expresan en la siguiente tabla:
+El plan de mantenimiento se acuerda a día 21/12/2022, con fecha de inicio y final ese mismo día, por el esfuerzo estimado de realización, que se estima en 1,5h, pero puede ser menor. Así, el plan de mantenimiento comenzaría a las 17:30h de ese día y terminaría a las 20:30h. Las tareas, con sus duraciones, se expresan en la siguiente tabla:
 
 TAREA | ENCARGADO | DURACIÓN | HORA LÍMITE
 -- | -- | -- | --
-T1 | JORGE | 30min | 17:00h
-T2 | ALONSO | 30min | 17:30h
-Informes | ALONSO Y JORGE | 30min | 19:00h
+T1 | JORGE | 1 HORA | 18:30h
+T2 | ALONSO | 1 HORA | 19:30h
+Informes | ALONSO Y JORGE | 1 HORA | 20:30h
 
+###Registro de aprobación
 
 
 
