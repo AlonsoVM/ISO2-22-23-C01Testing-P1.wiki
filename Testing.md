@@ -14,6 +14,11 @@ Tablas de verdad del método principal:
 A partir de esto, el conjunto de casos de prueba generado es el siguiente:
 ![Captura de pantalla 2022-12-21 151120](https://user-images.githubusercontent.com/114908143/208925258-a8c24db9-a70f-40a5-8677-f529e9fefafc.png)
 
+# Soluciones para los test
+Una vez generado los test, se ha tenido que rectificar el conjunto de casos de prueba, ya que para nuestra clase "fechaP", no se alcanzaba el nivel de cobertura deseado. Inspeccionado los informes de Jacoco, hemos observado que el problema que nos hacía bajar esa cobertura, eran los getters y setters de dicha clase. Para solucionarlo, se han añadido dos test más:
+![Captura de pantalla 2022-12-21 151552](https://user-images.githubusercontent.com/114908143/208926104-1f00ea23-c7ed-4436-8384-110e2bee4641.png)
+
+
 
 
 
