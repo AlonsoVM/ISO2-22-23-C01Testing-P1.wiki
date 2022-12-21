@@ -2,3 +2,7 @@
 En esta sección se explicara las pruebas llevadas acabo en el software.
 # Estrategia
 La estrategia que hemos seguido, ha sido obtener un nivel de cobertura del 75%, para ello y viendo el código sobre el que había que ejecutar las pruebas, hemos seleccionado la cobertura de decisiones debido a la simplicidad del código. Esto es debido a que la mayoría de las decisiones vienen condicionadas por un if. De tal modo que al evaluar todas la decisiones del programa a verdadero y falso, se alcanzará una cobertura del 75%.
+# Casos de prueba
+Para definir los casos de prueba, nos apoyaremos en la documentación generado durante el ejercicio teórico de esta misma asignatura. Para ello se ha construido una con lo parámetros, clases de equivalencia y valores de prueba.
+ 
+![Captura de pantalla 2022-12-21 150536](https://user-images.githubusercontent.com/114908143/208924026-dd205e49-27de-442c-973d-cd62ba9acb68.png)
