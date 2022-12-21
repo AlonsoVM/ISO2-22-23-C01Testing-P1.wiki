@@ -45,7 +45,7 @@ La asignación de tareas, se acuerda en el equipo de la siguiente forma:
 * T1 - JORGE
 * T2 - ALONSO
 
-###Plan de mantenimiento
+### Plan de mantenimiento
 El plan de mantenimiento se acuerda a día 21/12/2022, con fecha de inicio y final ese mismo día, por el esfuerzo estimado de realización, que se estima en 1,5h, pero puede ser menor. Así, el plan de mantenimiento comenzaría a las 17:30h de ese día y terminaría a las 20:30h. Las tareas, con sus duraciones, se expresan en la siguiente tabla:
 
 TAREA | ENCARGADO | DURACIÓN | HORA LÍMITE
@@ -54,7 +54,7 @@ T1 | JORGE | 1 HORA | 18:30h
 T2 | ALONSO | 1 HORA | 19:30h
 Informes | ALONSO Y JORGE | 1 HORA | 20:30h
 
-###Registro de aprobación
+### Registro de aprobación
 
 
 
