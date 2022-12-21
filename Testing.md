@@ -27,6 +27,20 @@ Una vez generado los test, se ha tenido que rectificar el conjunto de casos de p
 
 ![Captura de pantalla 2022-12-21 152034](https://user-images.githubusercontent.com/114908143/208926942-985fe53b-9cef-45d8-9fda-82c7c030b4e5.png)
 
+# Informe Jacoco
+Cobertura a nivel de paquete:
+![Captura de pantalla 2022-12-21 152548](https://user-images.githubusercontent.com/114908143/208928089-8a043314-77da-42bb-a053-d2223dadd4af.png)
+
+Cobertura a nivel de clase:
+![Captura de pantalla 2022-12-21 152819](https://user-images.githubusercontent.com/114908143/208928640-c1ba8533-ab10-4663-ae93-d9c3462d25a6.png)
+
+![image](https://user-images.githubusercontent.com/114908143/208928865-28d2e4fc-ebf0-46a8-a7aa-608837c54a0c.png)
+
+
+
+
+
+
 
 
 
