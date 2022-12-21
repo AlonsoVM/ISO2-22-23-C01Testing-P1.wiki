@@ -34,7 +34,13 @@ Cobertura a nivel de paquete:
 Cobertura a nivel de clase:
 ![Captura de pantalla 2022-12-21 152819](https://user-images.githubusercontent.com/114908143/208928640-c1ba8533-ab10-4663-ae93-d9c3462d25a6.png)
 
+Análisis del mátodo principal:
 ![image](https://user-images.githubusercontent.com/114908143/208928865-28d2e4fc-ebf0-46a8-a7aa-608837c54a0c.png)
+
+Análisis de la clase:
+
+![image](https://user-images.githubusercontent.com/114908143/208929106-9c9d43ee-9b63-408c-882d-572f906a96c2.png)
+
 
 
 
