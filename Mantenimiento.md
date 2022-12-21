@@ -8,6 +8,9 @@ Clase fechaP:
 
 Según FindBugs, que indica 3 bugs, los errores a mejorar del código serían los siguientes:
 
+## Informe de diagnóstico
+### Estudio de los posibles cambios
+
 
 
 
