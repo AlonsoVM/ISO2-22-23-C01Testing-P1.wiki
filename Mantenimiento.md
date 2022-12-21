@@ -19,27 +19,29 @@ Los nombres de las clases deben ser sustantivos, en mayúsculas y minúsculas, c
 ### Estudio de los posibles cambios
 Los posibles cambios al sistema para solucionar los problemas detectados anteriormente con los plugins serían los siguientes: **PC:**Posible cambio.
 
-* PC1: renombrar la clase fechaP por FechaP
+* PC1 - En el método _comprobarDatos_ de la clase _calculoBisiesto_, donde teníamos un return por cada if, se puede crear una variable de tipo String, que sea a lo que se asigna el valor de salida y al final del método, un único return que devuelva esa variable.
 
-* PC2: renombrar la clase calculoBisiesto por CalculoBisiesto
+* PC2 - En la clase _calculoBisiesto_ el nombre tiene similitud con uno de los métodos: _comprobarBisiesto_. La clase principal se puede llamar de otra forma como por ejemplo: ProgramaBuscaBisiestos.
 
 Con estos cambios se satisfarían todos los criterios propuestos por PMD/Findbugs para mejorar el código.
 
 ### Análisis de viabilidad
 Para cada cambio, la viabilidad será diferente, por lo que analizaremos estos de forma individual:
 
-* PC1: 
+* PC1: Para realizar este cambio, supondría la creación de una nueva variable y la sustitución de todos los return por una asignación de el valor deseado a esta. Además, es sencillo de implementar por lo que es viable, ya que cambiaría el funcionamiento del programa pero no el resultado con un esfuerzo pequeño.
 
-* PC2:
+* PC2: Para realizar este cambio, tendríamos que cambiar los nombres de los parámetros introducidos en el constructor. De nuevo, no es un cambio que suponga gran esfuerzo, por lo que es viable.
 
-En resumen, los cuatro cambios propuestos son viables, por lo que se realizarán en su totalidad. El orden se define en las secciones siguientes.
+* PC3: En el método _comprobarBisiesto_ de la clase _calculoBisiesto_, ambos nombres son bastante similares y pueden dar lugar a confusión. No es un cambio que suponga gran esfuerzo, por lo que es viable.
+
+En resumen, los dos cambios propuestos son viables, por lo que se realizarán en su totalidad. El orden se define en las secciones siguientes.
 
 ### Criterio de prioridad
 El criterio de prioridad se ha organizado de acuerdo al nivel de esfuerzo de solución del error. Por ello, se producirán primero aquellos cambios que supongan más esfuerzo y más tarde aquellos con un esfuerzo mínimo.
 PC | PRIORIDAD
 |-----------|--------------|
 |PC1 | 1
-|PC2 | 1
+|PC2 | 2
 
 ###Asignación de tareas
 Las tareas a realizar para los cambios serían las siguientes:
