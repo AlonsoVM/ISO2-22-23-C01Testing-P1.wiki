@@ -66,8 +66,10 @@ Informes | ALONSO Y JORGE | 1 HORA | 19:30h
 
 El registro de aprobación es aprobado por los integrantes del equipo a día 21/12/2022. Se crean los issues y se realizan todas las tareas, cerrando los issues correspondientes a la milestone "Mantenimiento". A continuación podemos ver una captura que verifica que todos los issues están cerrados, así como los incrementos mediante commits: NOTA: Tras algunos problemas a la hora de subir los informes, hay 1 commit sobre la rama Mantenimiento que es el incremento real de esta.
 
+![image](https://user-images.githubusercontent.com/72616700/208978441-ae1513e4-3647-4530-bc13-2fc7d572c699.png)
 
 
+![image](https://user-images.githubusercontent.com/72616700/208978731-20f5722c-e83c-4835-8885-562eb52dd861.png)
 
 
 ## Informe de ejecución
