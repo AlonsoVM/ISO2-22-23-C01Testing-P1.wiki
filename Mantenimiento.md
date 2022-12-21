@@ -50,11 +50,11 @@ El plan de mantenimiento se acuerda a día 21/12/2022, con fecha de inicio y fin
 
 TAREA | ENCARGADO | DURACIÓN | HORA LÍMITE
 -- | -- | -- | --
-T1 | Carlos | 30min | 17:00h
-T2 | Víctor | 30min | 17:30h
-T3 | Carlos | 30min | 18:00h
-T4 | Víctor | 30min | 18:30h
-Informes | Víctor y Carlos | 30min | 19:00h
+T1 | JORGE | 30min | 17:00h
+T2 | ALONSO | 30min | 17:30h
+Informes | ALONSO Y JORGE | 30min | 19:00h
+
+
 
 
 
