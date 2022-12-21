@@ -8,7 +8,8 @@ Para definir los casos de prueba, nos apoyaremos en la documentación generado d
 ![Captura de pantalla 2022-12-21 150536](https://user-images.githubusercontent.com/114908143/208924026-dd205e49-27de-442c-973d-cd62ba9acb68.png)
 
 Tablas de verdad del método principal:
-![Captura de pantalla 2022-12-21 151120](https://user-images.githubusercontent.com/114908143/208927042-1d0d9668-fc6d-49c3-83c9-cdfb6e7d5129.png)
+![Captura de pantalla 2022-12-21 152220](https://user-images.githubusercontent.com/114908143/208927401-680d7d00-43a6-406e-aeb8-a5f773a90807.png)
+
 
 
 
