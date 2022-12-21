@@ -2,9 +2,9 @@
 
 Tras realizar la ejecución de los plugins sobre el proyecto, obtenemos los informes generados por estos. Así, según PMD, los errores a mejorar del código serían los siguientes:
 
-Clase calculoBisiesto:
+Clase calculoBisiesto: El nombre de la clase ISO_C01_G01.YearBisiesto.calculoBisiesto no comienza con una letra mayúscula
 
-Clase fechaP:
+Clase fechaP: El nombre de la clase ISO_C01_G01.YearBisiesto.calculoBisiesto no comienza con una letra mayúscula
 
 Según FindBugs, indica 2 bugs donde ambos sobre el mismo problema. Los errores a mejorar del código serían los siguientes:
 
