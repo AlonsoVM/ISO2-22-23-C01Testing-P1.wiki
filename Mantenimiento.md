@@ -60,7 +60,7 @@ TAREA | ENCARGADO | DURACIÓN | HORA LÍMITE
 -- | -- | -- | --
 T1 | JORGE | 30 MIN | 18:00h
 T2 | ALONSO | 30 MIN | 18:30h
-Informes | ALONSO Y JORGE | 1 HORA | 20:30h
+Informes | ALONSO Y JORGE | 1 HORA | 19:30h
 
 ### Registro de aprobación
 
