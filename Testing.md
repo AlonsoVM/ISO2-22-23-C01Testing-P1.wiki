@@ -18,6 +18,13 @@ A partir de esto, el conjunto de casos de prueba generado es el siguiente:
 Una vez generado los test, se ha tenido que rectificar el conjunto de casos de prueba, ya que para nuestra clase "fechaP", no se alcanzaba el nivel de cobertura deseado. Inspeccionado los informes de Jacoco, hemos observado que el problema que nos hacía bajar esa cobertura, eran los getters y setters de dicha clase. Para solucionarlo, se han añadido dos test más:
 ![Captura de pantalla 2022-12-21 151552](https://user-images.githubusercontent.com/114908143/208926104-1f00ea23-c7ed-4436-8384-110e2bee4641.png)
 
+# Informe Surefire
+![Captura de pantalla 2022-12-21 151853](https://user-images.githubusercontent.com/114908143/208926644-f164d613-42ca-4027-acf4-a035f9dd4eaa.png)
+
+![Captura de pantalla 2022-12-21 151941](https://user-images.githubusercontent.com/114908143/208926817-43ec5077-1dce-4f0e-ae8e-2684f60f024a.png)
+
+![Captura de pantalla 2022-12-21 152034](https://user-images.githubusercontent.com/114908143/208926942-985fe53b-9cef-45d8-9fda-82c7c030b4e5.png)
+
 
 
 
