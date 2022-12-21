@@ -6,3 +6,9 @@ La estrategia que hemos seguido, ha sido obtener un nivel de cobertura del 75%, 
 Para definir los casos de prueba, nos apoyaremos en la documentación generado durante el ejercicio teórico de esta misma asignatura. Para ello se ha construido una con lo parámetros, clases de equivalencia y valores de prueba.
  
 ![Captura de pantalla 2022-12-21 150536](https://user-images.githubusercontent.com/114908143/208924026-dd205e49-27de-442c-973d-cd62ba9acb68.png)
+
+Tablas de verdad del método principal:
+![image](https://user-images.githubusercontent.com/114908143/208924339-25e9ef19-af17-4be9-9386-8eeaad47c146.png)
+
+
+
