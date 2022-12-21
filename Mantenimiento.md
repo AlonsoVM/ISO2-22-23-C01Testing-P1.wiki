@@ -8,7 +8,7 @@ _Clase calculoBisiesto_
 
 _Clase fechaP_ 
 
-* El nombre de la clase ISO_C01_G01.YearBisiesto.calculoBisiesto no comienza con una letra mayúscula
+* El nombre de la clase ISO_C01_G01.YearBisiesto.fechaP no comienza con una letra mayúscula
 
 Según FindBugs, indica 2 bugs donde ambos sobre el mismo problema. Los errores a mejorar del código serían los siguientes:
 
@@ -19,9 +19,9 @@ Los nombres de las clases deben ser sustantivos, en mayúsculas y minúsculas, c
 ### Estudio de los posibles cambios
 Los posibles cambios al sistema para solucionar los problemas detectados anteriormente con los plugins serían los siguientes: **PC:**Posible cambio.
 
-* PC1:
+* PC1: renombrar la clase fechaP por FechaP
 
-* PC2:
+* PC2: renombrar la clase calculoBisiesto por CalculoBisiesto
 
 Con estos cambios se satisfarían todos los criterios propuestos por PMD/Findbugs para mejorar el código.
 
