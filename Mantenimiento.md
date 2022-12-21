@@ -21,7 +21,7 @@ Los posibles cambios al sistema para solucionar los problemas detectados anterio
 
 * PC1 - En el método _comprobarDatos_ de la clase _calculoBisiesto_, donde teníamos un return por cada if, se puede crear una variable de tipo String, que sea a lo que se asigna el valor de salida y al final del método, un único return que devuelva esa variable.
 
-* PC2 - En la clase _calculoBisiesto_ el nombre tiene similitud con uno de los métodos: _comprobarBisiesto_. La clase principal se puede llamar de otra forma como por ejemplo: ProgramaBuscaBisiestos.
+* PC2 - En la clase **calculoBisiesto** el nombre tiene similitud con uno de los métodos: _comprobarBisiesto_. La clase principal se puede llamar de otra forma como por ejemplo: **BuscadorFechasBisiestos.**
 
 Con estos cambios se satisfarían todos los criterios propuestos por PMD/Findbugs para mejorar el código.
 
@@ -30,9 +30,7 @@ Para cada cambio, la viabilidad será diferente, por lo que analizaremos estos d
 
 * PC1: Para realizar este cambio, supondría la creación de una nueva variable y la sustitución de todos los return por una asignación de el valor deseado a esta. Además, es sencillo de implementar por lo que es viable, ya que cambiaría el funcionamiento del programa pero no el resultado con un esfuerzo pequeño.
 
-* PC2: Para realizar este cambio, tendríamos que cambiar los nombres de los parámetros introducidos en el constructor. De nuevo, no es un cambio que suponga gran esfuerzo, por lo que es viable.
-
-* PC3: En el método _comprobarBisiesto_ de la clase _calculoBisiesto_, ambos nombres son bastante similares y pueden dar lugar a confusión. No es un cambio que suponga gran esfuerzo, por lo que es viable.
+* PC2: Para realizar este cambio, tendríamos que cambiar el nombre de la clase principal. No es un cambio que suponga gran esfuerzo, por lo que es viable.
 
 En resumen, los dos cambios propuestos son viables, por lo que se realizarán en su totalidad. El orden se define en las secciones siguientes.
 
@@ -46,21 +44,22 @@ PC | PRIORIDAD
 ###Asignación de tareas
 Las tareas a realizar para los cambios serían las siguientes:
 
-* T1:
-* T2:
+* T1: Creación de una nueva variable de tipo String y sustitución de todos los return por una asignación de el valor deseado a esta variable. Añadir return al final del método.
+
+* T2: Cambiar los nombres de la clase **calculoBisiesto**
 
 La asignación de tareas, se acuerda en el equipo de la siguiente forma:
 
-* T1 - JORGE
-* T2 - ALONSO
+* T1 - Jorge López Villamayor
+* T2 - Alonso Villamayor Moreno
 
 ### Plan de mantenimiento
-El plan de mantenimiento se acuerda a día 21/12/2022, con fecha de inicio y final ese mismo día, por el esfuerzo estimado de realización, que se estima en 1,5h, pero puede ser menor. Así, el plan de mantenimiento comenzaría a las 17:30h de ese día y terminaría a las 20:30h. Las tareas, con sus duraciones, se expresan en la siguiente tabla:
+El plan de mantenimiento se acuerda a día 21/12/2022, con fecha de inicio y final ese mismo día, por el esfuerzo estimado de realización, que se estima en 1,5h, pero puede ser menor. Así, el plan de mantenimiento comenzaría a las 17:30h de ese día y terminaría a las 19:30h. Las tareas, con sus duraciones, se expresan en la siguiente tabla:
 
 TAREA | ENCARGADO | DURACIÓN | HORA LÍMITE
 -- | -- | -- | --
-T1 | JORGE | 1 HORA | 18:30h
-T2 | ALONSO | 1 HORA | 19:30h
+T1 | JORGE | 30 MIN | 18:00h
+T2 | ALONSO | 30 MIN | 18:30h
 Informes | ALONSO Y JORGE | 1 HORA | 20:30h
 
 ### Registro de aprobación
