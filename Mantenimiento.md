@@ -78,8 +78,6 @@ El registro de aprobación es aprobado por los integrantes del equipo a día 21/
 
 Para tratar con el mantenimiento, se crea la rama Mantenimiento, que contendrá los informes y cambios correspondientes a los incrementos de estos. A su vez, en caso de que los cambios sean fructíferos, se planteará la opción de realizar un pull&request hacia la rama main, con el objetivo de incrementar esta hasta su versión 1.0.0, ya con el mantenimiento comprobado.
 
-Actualización: Se decide crear un nueva rama, Pruebas, que contendrá la copia del main antes del merge con Mantenimiento, para que quede constancia del estado inicial del sistema, tras la primera iteración relacionada con la creación y las pruebas iniciales.
-
 ### Estado del sistema tras los cambios
 
 Tras realizar la ejecución de los plugins sobre el proyecto, obtenemos los informes generados por estos. Como era de esperar, los cambios realizados han solucionado los problemas relacionados de la T1 y T2.
