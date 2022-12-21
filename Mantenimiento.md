@@ -77,6 +77,8 @@ El registro de aprobación es aprobado por los integrantes del equipo a día 21/
 ### Uso de ramas para cambios en mantenimiento
 
 Para tratar con el mantenimiento, se crea la rama Mantenimiento, que contendrá los informes y cambios correspondientes a los incrementos de estos. A su vez, en caso de que los cambios sean fructíferos, se planteará la opción de realizar un pull&request hacia la rama main, con el objetivo de incrementar esta hasta su versión 1.0.0, ya con el mantenimiento comprobado.
+![image](https://user-images.githubusercontent.com/114908143/208980990-f499dead-4306-41df-a48f-3a43e3f1a598.png)
+
 
 ### Estado del sistema tras los cambios
 
